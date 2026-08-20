@@ -1,0 +1,208 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #f5efe6;
+}
+
+.navbar {
+    background-color: #000;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 28px;
+    font-weight: bold;
+    color: #d6d6d6 !important;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 20px;
+}
+
+.nav-link:hover {
+    color: #d6d6d6 !important;
+}
+
+.hero {
+    height: 100vh;
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.45)
+        ),
+        url("https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.hero-content {
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #d3d3d3;
+}
+
+.hero-content p {
+    font-size: 22px;
+    margin-bottom: 30px;
+    color: #eeeeee;
+}
+
+.btn-main {
+    background-color: #000;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.btn-main:hover {
+    background-color: #333;
+    color: white;
+}
+
+.section-padding {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 40px;
+    color: #333;
+    font-weight: bold;
+}
+
+.section-title p {
+    color: #777;
+}
+
+.menu-card {
+    border: none;
+    background-color: #fffaf4;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    height: 100%;
+}
+
+
+.menu-card img {
+    height: 230px;
+    object-fit: cover;
+}
+
+.menu-card .card-body {
+    padding: 25px;
+}
+
+.menu-card .card-title {
+    color: #333;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu-card .card-text {
+    color: #666;
+}
+
+.price {
+    color: #333;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.about {
+    background-color: #eee7dc;
+}
+
+.about h2 {
+    color: #333;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.about p {
+    line-height: 1.8;
+    color: #555;
+}
+
+.about-image {
+    width: 100%;
+    border-radius: 10px;
+}
+
+#contact {
+    background-color: #f5efe6;
+}
+
+.form-control {
+    padding: 12px;
+    border: 1px solid #ccc;
+    background-color: #fffaf4;
+}
+
+.form-control:focus {
+    border-color: #000;
+    box-shadow: 0 0 0 0.2rem rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    background-color: #000;
+    color: white;
+    padding: 30px 0;
+}
+
+footer p {
+    margin-bottom: 15px;
+}
+
+.social-icons a {
+    color: #d3d3d3;
+    font-size: 22px;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    color: white;
+}
+
+@media (max-width: 768px) {
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-content p {
+        font-size: 18px;
+    }
+
+    .section-title h2 {
+        font-size: 32px;
+    }
+
+    .navbar-nav {
+        text-align: center;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+}
